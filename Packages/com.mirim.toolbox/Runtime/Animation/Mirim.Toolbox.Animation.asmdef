@@ -1,7 +1,12 @@
 {
     "name": "Mirim.Toolbox.Animation",
     "rootNamespace": "Mirim.Toolbox.Animation",
-    "references": ["Mirim.Toolbox.Core", "Unity.TextMeshPro"],
+    "references": [
+        "Mirim.Toolbox.Core",
+        "NaughtyAttributes.Core",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,

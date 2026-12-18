@@ -4,7 +4,9 @@
     "references": [
         "Mirim.Toolbox.Core",
         "Mirim.Toolbox.UI",
-        "Mirim.Toolbox.Animation"
+        "Mirim.Toolbox.Animation",
+        "NaughtyAttributes.Core",
+        "NaughtyAttributes.Editor"
     ],
     "includePlatforms": [
         "Editor"

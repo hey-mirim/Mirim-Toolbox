@@ -1,7 +1,9 @@
 {
     "name": "Mirim.Toolbox.Core",
     "rootNamespace": "Mirim.Toolbox.Core",
-    "references": [],
+    "references": [
+        "NaughtyAttributes.Core"
+    ],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,

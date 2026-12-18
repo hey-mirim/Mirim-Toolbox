@@ -1,7 +1,14 @@
 {
     "name": "Mirim.Toolbox.UI",
     "rootNamespace": "Mirim.Toolbox.UI",
-    "references": ["Mirim.Toolbox.Core"],
+    "references": [
+        "Mirim.Toolbox.Core",
+        "Mirim.Toolbox.Animation",
+        "NaughtyAttributes.Core",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem"
+    ],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,

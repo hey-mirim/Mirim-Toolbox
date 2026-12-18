@@ -1,0 +1,41 @@
+* text=auto
+
+# Code and shaders
+*.cs text diff=csharp
+*.shader text
+*.hlsl text
+*.cginc text
+*.shadergraph text
+*.shadersubgraph text
+*.asmdef text
+*.json text
+*.md text
+
+# Unity YAML
+*.meta text
+*.asset text merge=unityyamlmerge
+*.mat text merge=unityyamlmerge
+*.prefab text merge=unityyamlmerge
+*.unity text merge=unityyamlmerge
+*.anim text merge=unityyamlmerge
+*.controller text merge=unityyamlmerge
+*.spriteatlas text merge=unityyamlmerge
+*.spriteatlasv2 text merge=unityyamlmerge
+
+# Binaries
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.tga binary
+*.tif binary
+*.exr binary
+*.hdr binary
+*.ttf binary
+*.otf binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.fbx binary
+*.dll binary
+*.unitypackage binary
