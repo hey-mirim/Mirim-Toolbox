@@ -13,7 +13,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versio
 - UI: UIAnimationBehaviour, drag & drop (UI and World2D), tooltip, layout helpers, UI VFX, FadeManager, MultiGraphicButton, OutlinedText, GamepadFocusScope.
 - Editor: TextureArrayWizard, TextureExporterWindow.
 - Shaders under `Mirim/<2D|UI|PostProcess>/...` (VFX nested per category), Shader Graph sub-graphs under `Mirim/Helpers/...`.
-- Dependencies: URP 17 and Shader Graph 17 declared; NaughtyAttributes via OpenUPM.
+- Dependencies: URP 17 and Shader Graph 17 declared; NaughtyAttributes via OpenUPM; built-in modules Animation (required by NaughtyAttributes), Physics2D and ImageConversion. Verified compiling in an empty project without Netcode.
 - Art: utility sprites, VFX particles, icons and Mirim branding.
 
 ### Changed (vs. Minikin originals)

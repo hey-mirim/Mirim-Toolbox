@@ -93,6 +93,13 @@ namespace Mirim.Toolbox.Core
                 l_hash *= 1099511628211;
             }
 
+            // FNV-1a alone barely spreads the low bits for similar ids; the Murmur3 finalizer fixes that.
+            l_hash ^= l_hash >> 33;
+            l_hash *= 0xff51afd7ed558ccd;
+            l_hash ^= l_hash >> 33;
+            l_hash *= 0xc4ceb9fe1a85ec53;
+            l_hash ^= l_hash >> 33;
+
             return l_hash;
         }
     }
