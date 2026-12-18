@@ -1,0 +1,14 @@
+{
+    "name": "Mirim.Toolbox.UI",
+    "rootNamespace": "Mirim.Toolbox.UI",
+    "references": ["Mirim.Toolbox.Core"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

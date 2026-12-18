@@ -1,0 +1,25 @@
+{
+    "name": "Mirim.Toolbox.Netcode",
+    "rootNamespace": "Mirim.Toolbox.Netcode",
+    "references": [
+        "Mirim.Toolbox.Core",
+        "Unity.Netcode.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "MIRIM_NETCODE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.netcode.gameobjects",
+            "expression": "2.0.0",
+            "define": "MIRIM_NETCODE"
+        }
+    ],
+    "noEngineReferences": false
+}
