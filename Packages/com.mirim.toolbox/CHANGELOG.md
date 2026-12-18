@@ -21,6 +21,9 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versio
 - `World2DDropZone`: self-registers; rejection logs only when verbose.
 - `UIHoverTooltipManager`, `BackgroundScrollEffect`, `UIRotateWithParallax`: coroutines instead of `Update`. `UIRotateWithParallax` fields renamed to `m_` (with `FormerlySerializedAs`).
 - `NetworkSingleton`: `FindObjectsByType` instead of deprecated `FindObjectsOfType`.
+- `PlayerPseudonym`: hash gets a Murmur3 finalizer so similar ids no longer collide. Names differ from Minikin for the same id.
+- `ToolboxUtils.IsValidEmail` returns `false` for null/empty instead of throwing.
+- Edit-mode tests for Core: `PlayerPseudonym`, `PlayerRegion`, `ServiceLocator`, `ToolboxUtils`.
 - File names now match class names: `WorldLayout.cs`, `UIHoverTooltipManager.cs`, `UIRotateWithParallax.cs`.
 
 ### Removed

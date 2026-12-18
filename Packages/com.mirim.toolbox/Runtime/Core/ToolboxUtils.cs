@@ -34,7 +34,7 @@ namespace Mirim.Toolbox.Core
             return l_higher;
         }
 
-        public static bool IsValidEmail(string p_email) => Regex.IsMatch(p_email, k_emailPattern);
+        public static bool IsValidEmail(string p_email) => !string.IsNullOrEmpty(p_email) && Regex.IsMatch(p_email, k_emailPattern);
 
         public static Vector2 GetNormalizedScreenPosition(Vector3 p_worldPosition)
         {
